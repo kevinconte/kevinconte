@@ -32,11 +32,11 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## 🛠️ Tech Stack & Skills
+##  Tech Stack & Skills
 
 <div align="center">
 
-### 💻 Linguaggi di Programmazione
+###  Linguaggi di Programmazione
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
@@ -46,13 +46,13 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 </p>
 
-### 🚀 Framework & Librerie
+###  Framework & Librerie
 <p>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
   <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SCSS"/>
 </p>
 
-### 🔧 Tools & Ambienti
+###  Tools & Ambienti
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
@@ -61,7 +61,7 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </p>
 
-### 🎯 Specializzazioni
+###  Corsi frequentati 
 <p>
   <img src="https://img.shields.io/badge/Cyber_Security-00979D?style=for-the-badge&logo=security&logoColor=white" alt="Cyber Security"/>
   <img src="https://img.shields.io/badge/Digital_Marketing-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Digital Marketing"/>
@@ -72,7 +72,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## 💼 Esperienze Professionali
+##  Esperienze Professionali
 
 <table>
 <tr>
@@ -118,30 +118,13 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kevinconte&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22aaff&text_color=c9d1d9" alt="Top Languages" />
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 🎯 Soft Skills
-
-<div align="center">
-
-| 💡 Skill | 📈 Level |
-|----------|----------|
-| Problem Solving | ████████░░ 80% |
-| Teamwork | █████████░ 90% |
-| Attenzione ai Dettagli | ████████░░ 85% |
-| Gestione Tempo | ████████░░ 80% |
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
 ## 🌍 Lingue
 
 🇮🇹 **Italiano** - Madrelingua  
 🇬🇧 **Inglese** - B1  
 🇫🇷 **Francese** - A1
 
-## 🎮 Hobby & Interessi
+##  Hobby & Interessi
 
 <div align="center">
 
